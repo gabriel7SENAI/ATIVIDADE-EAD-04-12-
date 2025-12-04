@@ -1,0 +1,14 @@
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\bin\Debug\net9.0\ATIVIDADE EAD (04-12).exe
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\bin\Debug\net9.0\ATIVIDADE EAD (04-12).deps.json
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\bin\Debug\net9.0\ATIVIDADE EAD (04-12).runtimeconfig.json
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\bin\Debug\net9.0\ATIVIDADE EAD (04-12).dll
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\bin\Debug\net9.0\ATIVIDADE EAD (04-12).pdb
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).AssemblyInfoInputs.cache
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).AssemblyInfo.cs
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).dll
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\refint\ATIVIDADE EAD (04-12).dll
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).pdb
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ATIVIDADE EAD (04-12).genruntimeconfig.cache
+C:\Users\Pichau\Documents\Gabriel Cavalheiro\ATIVIDADE EAD (04-12)\obj\Debug\net9.0\ref\ATIVIDADE EAD (04-12).dll

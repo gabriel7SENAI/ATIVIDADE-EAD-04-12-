@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ATIVIDADE EAD (04-12)/1.0.0": {
+        "runtime": {
+          "ATIVIDADE EAD (04-12).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ATIVIDADE EAD (04-12)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
